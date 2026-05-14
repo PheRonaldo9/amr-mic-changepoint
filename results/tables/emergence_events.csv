@@ -1,0 +1,11 @@
+pathogen,antimicrobial,country,definition,year,prev_year,prev_rate,curr_rate,delta_pp,criteria_a,criteria_b,criteria_c
+Klebsiella pneumoniae,Imipenem,South Africa,primary,2017,2016,3.7037037037037033,8.16326530612245,4.459561602418746,True,False,False
+Klebsiella pneumoniae,Imipenem,South Africa,primary,2020,2019,12.037037037037036,23.48993288590604,11.452895848869003,False,True,True
+Klebsiella pneumoniae,Imipenem,South Africa,primary,2022,2021,21.428571428571427,32.18390804597701,10.755336617405586,False,True,False
+Klebsiella pneumoniae,Imipenem,South Africa,strict,2020,2019,12.037037037037036,23.48993288590604,11.452895848869003,False,True,True
+Klebsiella pneumoniae,Imipenem,South Africa,strict,2022,2021,21.428571428571427,32.18390804597701,10.755336617405586,False,True,False
+Klebsiella pneumoniae,Meropenem,South Africa,primary,2017,2016,1.3333333333333337,7.83132530120482,6.497991967871486,True,False,False
+Klebsiella pneumoniae,Meropenem,South Africa,primary,2021,2020,19.463087248322147,23.214285714285715,3.7511984659635687,False,False,True
+Klebsiella pneumoniae,Meropenem,South Africa,primary,2022,2021,23.214285714285715,40.22988505747127,17.015599343185556,False,True,False
+Klebsiella pneumoniae,Meropenem,South Africa,strict,2021,2020,19.463087248322147,23.214285714285715,3.7511984659635687,False,False,True
+Klebsiella pneumoniae,Meropenem,South Africa,strict,2022,2021,23.214285714285715,40.22988505747127,17.015599343185556,False,True,False

@@ -1,0 +1,93 @@
+pathogen,antimicrobial,country,year,n_isolates,n_resistant,resistance_pct
+Escherichia coli,Imipenem,Israel,2012,108,1,0.9259259259259258
+Escherichia coli,Imipenem,Israel,2013,143,0,0.0
+Escherichia coli,Imipenem,Israel,2014,142,2,1.4084507042253522
+Escherichia coli,Imipenem,Israel,2015,108,0,0.0
+Escherichia coli,Imipenem,Israel,2016,124,0,0.0
+Escherichia coli,Imipenem,Israel,2017,159,0,0.0
+Escherichia coli,Imipenem,Israel,2018,103,2,1.9417475728155338
+Escherichia coli,Imipenem,Israel,2019,98,0,0.0
+Escherichia coli,Imipenem,Israel,2020,104,0,0.0
+Escherichia coli,Imipenem,Israel,2021,100,1,1.0
+Escherichia coli,Imipenem,Israel,2022,109,2,1.834862385321101
+Escherichia coli,Imipenem,Israel,2023,69,2,2.898550724637681
+Escherichia coli,Imipenem,South Africa,2012,107,0,0.0
+Escherichia coli,Imipenem,South Africa,2013,112,0,0.0
+Escherichia coli,Imipenem,South Africa,2014,109,0,0.0
+Escherichia coli,Imipenem,South Africa,2015,79,0,0.0
+Escherichia coli,Imipenem,South Africa,2016,142,0,0.0
+Escherichia coli,Imipenem,South Africa,2017,162,2,1.2345679012345678
+Escherichia coli,Imipenem,South Africa,2018,105,0,0.0
+Escherichia coli,Imipenem,South Africa,2019,107,1,0.9345794392523363
+Escherichia coli,Imipenem,South Africa,2020,133,0,0.0
+Escherichia coli,Imipenem,South Africa,2021,99,0,0.0
+Escherichia coli,Imipenem,South Africa,2022,74,0,0.0
+Escherichia coli,Imipenem,South Africa,2023,75,0,0.0
+Escherichia coli,Meropenem,Israel,2012,108,1,0.9259259259259258
+Escherichia coli,Meropenem,Israel,2013,143,0,0.0
+Escherichia coli,Meropenem,Israel,2014,142,2,1.4084507042253522
+Escherichia coli,Meropenem,Israel,2015,108,0,0.0
+Escherichia coli,Meropenem,Israel,2016,124,0,0.0
+Escherichia coli,Meropenem,Israel,2017,159,0,0.0
+Escherichia coli,Meropenem,Israel,2018,103,1,0.9708737864077669
+Escherichia coli,Meropenem,Israel,2020,104,0,0.0
+Escherichia coli,Meropenem,Israel,2021,100,1,1.0
+Escherichia coli,Meropenem,Israel,2022,109,1,0.9174311926605505
+Escherichia coli,Meropenem,Israel,2023,69,2,2.898550724637681
+Escherichia coli,Meropenem,South Africa,2012,144,0,0.0
+Escherichia coli,Meropenem,South Africa,2013,135,0,0.0
+Escherichia coli,Meropenem,South Africa,2014,109,0,0.0
+Escherichia coli,Meropenem,South Africa,2015,104,0,0.0
+Escherichia coli,Meropenem,South Africa,2016,167,0,0.0
+Escherichia coli,Meropenem,South Africa,2017,188,0,0.0
+Escherichia coli,Meropenem,South Africa,2020,133,0,0.0
+Escherichia coli,Meropenem,South Africa,2021,99,0,0.0
+Escherichia coli,Meropenem,South Africa,2023,75,0,0.0
+Klebsiella pneumoniae,Imipenem,Israel,2012,69,8,11.594202898550725
+Klebsiella pneumoniae,Imipenem,Israel,2013,103,5,4.854368932038835
+Klebsiella pneumoniae,Imipenem,Israel,2014,139,4,2.877697841726619
+Klebsiella pneumoniae,Imipenem,Israel,2015,107,2,1.8691588785046727
+Klebsiella pneumoniae,Imipenem,Israel,2016,119,0,0.0
+Klebsiella pneumoniae,Imipenem,Israel,2017,142,4,2.8169014084507045
+Klebsiella pneumoniae,Imipenem,Israel,2018,92,2,2.1739130434782608
+Klebsiella pneumoniae,Imipenem,Israel,2019,107,2,1.8691588785046727
+Klebsiella pneumoniae,Imipenem,Israel,2020,114,1,0.8771929824561403
+Klebsiella pneumoniae,Imipenem,Israel,2021,122,1,0.819672131147541
+Klebsiella pneumoniae,Imipenem,Israel,2022,96,1,1.0416666666666665
+Klebsiella pneumoniae,Imipenem,Israel,2023,70,2,2.857142857142857
+Klebsiella pneumoniae,Imipenem,South Africa,2012,78,0,0.0
+Klebsiella pneumoniae,Imipenem,South Africa,2013,71,1,1.4084507042253522
+Klebsiella pneumoniae,Imipenem,South Africa,2014,99,1,1.0101010101010102
+Klebsiella pneumoniae,Imipenem,South Africa,2015,84,2,2.380952380952381
+Klebsiella pneumoniae,Imipenem,South Africa,2016,135,5,3.7037037037037033
+Klebsiella pneumoniae,Imipenem,South Africa,2017,147,12,8.16326530612245
+Klebsiella pneumoniae,Imipenem,South Africa,2018,84,8,9.523809523809524
+Klebsiella pneumoniae,Imipenem,South Africa,2019,108,13,12.037037037037036
+Klebsiella pneumoniae,Imipenem,South Africa,2020,149,35,23.48993288590604
+Klebsiella pneumoniae,Imipenem,South Africa,2021,112,24,21.428571428571427
+Klebsiella pneumoniae,Imipenem,South Africa,2022,87,28,32.18390804597701
+Klebsiella pneumoniae,Imipenem,South Africa,2023,98,40,40.816326530612244
+Klebsiella pneumoniae,Meropenem,Israel,2012,69,8,11.594202898550725
+Klebsiella pneumoniae,Meropenem,Israel,2013,103,4,3.8834951456310676
+Klebsiella pneumoniae,Meropenem,Israel,2014,139,3,2.158273381294964
+Klebsiella pneumoniae,Meropenem,Israel,2015,107,2,1.8691588785046727
+Klebsiella pneumoniae,Meropenem,Israel,2016,119,0,0.0
+Klebsiella pneumoniae,Meropenem,Israel,2017,142,5,3.5211267605633805
+Klebsiella pneumoniae,Meropenem,Israel,2018,92,4,4.3478260869565215
+Klebsiella pneumoniae,Meropenem,Israel,2019,107,3,2.803738317757009
+Klebsiella pneumoniae,Meropenem,Israel,2020,114,1,0.8771929824561403
+Klebsiella pneumoniae,Meropenem,Israel,2021,122,1,0.819672131147541
+Klebsiella pneumoniae,Meropenem,Israel,2022,96,1,1.0416666666666665
+Klebsiella pneumoniae,Meropenem,Israel,2023,70,2,2.857142857142857
+Klebsiella pneumoniae,Meropenem,South Africa,2012,96,0,0.0
+Klebsiella pneumoniae,Meropenem,South Africa,2013,94,4,4.25531914893617
+Klebsiella pneumoniae,Meropenem,South Africa,2014,99,1,1.0101010101010102
+Klebsiella pneumoniae,Meropenem,South Africa,2015,109,3,2.7522935779816518
+Klebsiella pneumoniae,Meropenem,South Africa,2016,150,2,1.3333333333333335
+Klebsiella pneumoniae,Meropenem,South Africa,2017,166,13,7.83132530120482
+Klebsiella pneumoniae,Meropenem,South Africa,2018,84,9,10.714285714285714
+Klebsiella pneumoniae,Meropenem,South Africa,2019,108,15,13.88888888888889
+Klebsiella pneumoniae,Meropenem,South Africa,2020,149,29,19.463087248322147
+Klebsiella pneumoniae,Meropenem,South Africa,2021,112,26,23.214285714285715
+Klebsiella pneumoniae,Meropenem,South Africa,2022,87,35,40.229885057471265
+Klebsiella pneumoniae,Meropenem,South Africa,2023,98,37,37.755102040816325

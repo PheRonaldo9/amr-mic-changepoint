@@ -1,0 +1,676 @@
+pathogen,family,antimicrobial,year,country,mic_value_mg_per_L,clsi_breakpoint_classification,isolate_count_absolute,isolate_count_percent,isolate_count_cumulative
+Escherichia coli,Enterobacterales,Imipenem,2022,Israel,0.12,Susceptible,47,43.11926606,43.11926606
+Escherichia coli,Enterobacterales,Imipenem,2022,Israel,0.25,Susceptible,51,46.78899083,89.90825688
+Escherichia coli,Enterobacterales,Imipenem,2022,Israel,0.5,Susceptible,9,8.256880734,98.16513761
+Escherichia coli,Enterobacterales,Imipenem,2022,Israel,4,Resistant,1,0.917431193,99.08256881
+Escherichia coli,Enterobacterales,Imipenem,2022,Israel,8,Resistant,1,0.917431193,100
+Escherichia coli,Enterobacterales,Meropenem,2022,Israel,0.25,Susceptible,1,0.917431193,0.917431193
+Escherichia coli,Enterobacterales,Meropenem,2022,Israel,1,Susceptible,1,0.917431193,1.834862385
+Escherichia coli,Enterobacterales,Meropenem,2022,Israel,0.06,Susceptible,106,97.24770642,99.08256881
+Escherichia coli,Enterobacterales,Meropenem,2022,Israel,16,Resistant,1,0.917431193,100
+Escherichia coli,Enterobacterales,Imipenem,2023,Israel,0.12,Susceptible,36,52.17391304,52.17391304
+Escherichia coli,Enterobacterales,Imipenem,2023,Israel,0.25,Susceptible,21,30.43478261,82.60869565
+Escherichia coli,Enterobacterales,Imipenem,2023,Israel,0.5,Susceptible,8,11.5942029,94.20289855
+Escherichia coli,Enterobacterales,Imipenem,2023,Israel,1,Susceptible,1,1.449275362,95.65217391
+Escherichia coli,Enterobacterales,Imipenem,2023,Israel,2,Intermediate,1,1.449275362,97.10144928
+Escherichia coli,Enterobacterales,Imipenem,2023,Israel,4,Resistant,1,1.449275362,98.55072464
+Escherichia coli,Enterobacterales,Imipenem,2023,Israel,8,Resistant,1,1.449275362,100
+Escherichia coli,Enterobacterales,Meropenem,2023,Israel,0.12,Susceptible,1,1.449275362,1.449275362
+Escherichia coli,Enterobacterales,Meropenem,2023,Israel,0.25,Susceptible,1,1.449275362,2.898550725
+Escherichia coli,Enterobacterales,Meropenem,2023,Israel,16,Resistant,1,1.449275362,4.347826087
+Escherichia coli,Enterobacterales,Meropenem,2023,Israel,4,Resistant,1,1.449275362,5.797101449
+Escherichia coli,Enterobacterales,Meropenem,2023,Israel,0.06,Susceptible,65,94.20289855,100
+Escherichia coli,Enterobacterales,Imipenem,2021,South Africa,0.12,Susceptible,1,1.01010101,1.01010101
+Escherichia coli,Enterobacterales,Meropenem,2021,South Africa,0.06,Susceptible,1,1.01010101,1.01010101
+Escherichia coli,Enterobacterales,Imipenem,2022,South Africa,0.12,Susceptible,54,72.97297297,72.97297297
+Escherichia coli,Enterobacterales,Imipenem,2022,South Africa,0.25,Susceptible,16,21.62162162,94.59459459
+Escherichia coli,Enterobacterales,Imipenem,2022,South Africa,0.5,Susceptible,1,1.351351351,95.94594595
+Escherichia coli,Enterobacterales,Imipenem,2022,South Africa,0.06,Susceptible,3,4.054054054,100
+Escherichia coli,Enterobacterales,Meropenem,2022,South Africa,0.06,Susceptible,74,100,100
+Escherichia coli,Enterobacterales,Imipenem,2023,South Africa,0.12,Susceptible,44,58.66666667,58.66666667
+Escherichia coli,Enterobacterales,Imipenem,2023,South Africa,0.25,Susceptible,23,30.66666667,89.33333333
+Escherichia coli,Enterobacterales,Imipenem,2023,South Africa,0.5,Susceptible,4,5.333333333,94.66666667
+Escherichia coli,Enterobacterales,Imipenem,2023,South Africa,1,Susceptible,4,5.333333333,100
+Escherichia coli,Enterobacterales,Meropenem,2023,South Africa,0.25,Susceptible,2,2.666666667,2.666666667
+Escherichia coli,Enterobacterales,Meropenem,2023,South Africa,0.5,Susceptible,2,2.666666667,5.333333333
+Escherichia coli,Enterobacterales,Meropenem,2023,South Africa,1,Susceptible,2,2.666666667,8
+Escherichia coli,Enterobacterales,Meropenem,2023,South Africa,0.06,Susceptible,69,92,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2005,Israel,1,Susceptible,1,11.11111111,11.11111111
+Escherichia coli,Enterobacteriaceae,Meropenem,2005,Israel,0.06,Susceptible,8,88.88888889,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2006,Israel,0.12,Susceptible,2,5.128205128,5.128205128
+Escherichia coli,Enterobacteriaceae,Meropenem,2006,Israel,0.5,Susceptible,1,2.564102564,7.692307692
+Escherichia coli,Enterobacteriaceae,Meropenem,2006,Israel,0.06,Susceptible,36,92.30769231,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,Israel,0.12,Susceptible,4,4.081632653,4.081632653
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,Israel,0.25,Susceptible,8,8.163265306,12.24489796
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,Israel,0.5,Susceptible,3,3.06122449,15.30612245
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,Israel,1,Susceptible,4,4.081632653,19.3877551
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,Israel,2,Intermediate,16,16.32653061,35.71428571
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,Israel,4,Resistant,2,2.040816327,37.75510204
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,Israel,0.06,Susceptible,57,58.16326531,95.91836735
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,Israel,16,Resistant,4,4.081632653,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2008,Israel,0.12,Susceptible,2,1.639344262,1.639344262
+Escherichia coli,Enterobacteriaceae,Meropenem,2008,Israel,0.25,Susceptible,4,3.278688525,4.918032787
+Escherichia coli,Enterobacteriaceae,Meropenem,2008,Israel,8,Resistant,1,0.819672131,5.737704918
+Escherichia coli,Enterobacteriaceae,Meropenem,2008,Israel,0.06,Susceptible,115,94.26229508,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2009,Israel,0.12,Susceptible,4,1.93236715,1.93236715
+Escherichia coli,Enterobacteriaceae,Meropenem,2009,Israel,0.25,Susceptible,5,2.415458937,4.347826087
+Escherichia coli,Enterobacteriaceae,Meropenem,2009,Israel,0.06,Susceptible,198,95.65217391,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2010,Israel,0.12,Susceptible,1,0.497512438,0.497512438
+Escherichia coli,Enterobacteriaceae,Meropenem,2010,Israel,0.25,Susceptible,1,0.497512438,0.995024876
+Escherichia coli,Enterobacteriaceae,Meropenem,2010,Israel,0.5,Susceptible,1,0.497512438,1.492537313
+Escherichia coli,Enterobacteriaceae,Meropenem,2010,Israel,1,Susceptible,1,0.497512438,1.990049751
+Escherichia coli,Enterobacteriaceae,Meropenem,2010,Israel,2,Intermediate,1,0.497512438,2.487562189
+Escherichia coli,Enterobacteriaceae,Meropenem,2010,Israel,8,Resistant,1,0.497512438,2.985074627
+Escherichia coli,Enterobacteriaceae,Meropenem,2010,Israel,0.06,Susceptible,195,97.01492537,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,Israel,0.12,Susceptible,48,44.44444444,44.44444444
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,Israel,0.25,Susceptible,40,37.03703704,81.48148148
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,Israel,0.5,Susceptible,15,13.88888889,95.37037037
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,Israel,1,Susceptible,4,3.703703704,99.07407407
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,Israel,8,Resistant,1,0.925925926,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,Israel,0.015,Susceptible,32,29.62962963,29.62962963
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,Israel,0.03,Susceptible,72,66.66666667,96.2962963
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,Israel,0.06,Susceptible,3,2.777777778,99.07407407
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,Israel,8,Resistant,1,0.925925926,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,Israel,0.06,Susceptible,5,3.496503497,3.496503497
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,Israel,0.12,Susceptible,85,59.44055944,62.93706294
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,Israel,0.25,Susceptible,50,34.96503497,97.9020979
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,Israel,0.5,Susceptible,3,2.097902098,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,Israel,0.015,Susceptible,65,45.45454545,45.45454545
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,Israel,0.03,Susceptible,66,46.15384615,91.60839161
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,Israel,0.06,Susceptible,9,6.293706294,97.9020979
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,Israel,0.12,Susceptible,2,1.398601399,99.3006993
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,Israel,0.25,Susceptible,1,0.699300699,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,Israel,0.12,Susceptible,64,45.07042254,45.07042254
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,Israel,0.25,Susceptible,65,45.77464789,90.84507042
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,Israel,0.5,Susceptible,9,6.338028169,97.18309859
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,Israel,1,Susceptible,1,0.704225352,97.88732394
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,Israel,2,Intermediate,1,0.704225352,98.5915493
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,Israel,4,Resistant,1,0.704225352,99.29577465
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,Israel,8,Resistant,1,0.704225352,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,Israel,0.015,Susceptible,20,14.08450704,14.08450704
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,Israel,0.03,Susceptible,94,66.1971831,80.28169014
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,Israel,0.06,Susceptible,21,14.78873239,95.07042254
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,Israel,0.12,Susceptible,2,1.408450704,96.47887324
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,Israel,0.25,Susceptible,3,2.112676056,98.5915493
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,Israel,8,Resistant,1,0.704225352,99.29577465
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,Israel,8,Resistant,1,0.704225352,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,Israel,0.12,Susceptible,46,42.59259259,42.59259259
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,Israel,0.25,Susceptible,55,50.92592593,93.51851852
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,Israel,0.5,Susceptible,5,4.62962963,98.14814815
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,Israel,1,Susceptible,1,0.925925926,99.07407407
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,Israel,2,Intermediate,1,0.925925926,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,Israel,0.015,Susceptible,15,13.88888889,13.88888889
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,Israel,0.03,Susceptible,63,58.33333333,72.22222222
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,Israel,0.06,Susceptible,24,22.22222222,94.44444444
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,Israel,0.12,Susceptible,5,4.62962963,99.07407407
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,Israel,0.5,Susceptible,1,0.925925926,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2016,Israel,0.12,Susceptible,40,32.25806452,32.25806452
+Escherichia coli,Enterobacteriaceae,Imipenem,2016,Israel,0.25,Susceptible,72,58.06451613,90.32258065
+Escherichia coli,Enterobacteriaceae,Imipenem,2016,Israel,0.5,Susceptible,11,8.870967742,99.19354839
+Escherichia coli,Enterobacteriaceae,Imipenem,2016,Israel,1,Susceptible,1,0.806451613,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,Israel,0.015,Susceptible,8,6.451612903,6.451612903
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,Israel,0.03,Susceptible,91,73.38709677,79.83870968
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,Israel,0.06,Susceptible,21,16.93548387,96.77419355
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,Israel,0.12,Susceptible,3,2.419354839,99.19354839
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,Israel,0.25,Susceptible,1,0.806451613,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,Israel,0.06,Susceptible,2,1.257861635,1.257861635
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,Israel,0.12,Susceptible,124,77.98742138,79.24528302
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,Israel,0.25,Susceptible,26,16.35220126,95.59748428
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,Israel,0.5,Susceptible,5,3.144654088,98.74213836
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,Israel,1,Susceptible,2,1.257861635,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,Israel,0.008,Susceptible,2,1.257861635,1.257861635
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,Israel,0.015,Susceptible,87,54.71698113,55.97484277
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,Israel,0.03,Susceptible,66,41.50943396,97.48427673
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,Israel,0.06,Susceptible,2,1.257861635,98.74213836
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,Israel,0.12,Susceptible,1,0.628930818,99.37106918
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,Israel,1,Susceptible,1,0.628930818,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,Israel,0.12,Susceptible,41,39.80582524,39.80582524
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,Israel,0.25,Susceptible,52,50.48543689,90.29126214
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,Israel,0.5,Susceptible,7,6.796116505,97.08737864
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,Israel,1,Susceptible,1,0.970873786,98.05825243
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,Israel,4,Resistant,1,0.970873786,99.02912621
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,Israel,8,Resistant,1,0.970873786,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2018,Israel,0.12,Susceptible,3,2.912621359,2.912621359
+Escherichia coli,Enterobacteriaceae,Meropenem,2018,Israel,8,Resistant,1,0.970873786,3.883495146
+Escherichia coli,Enterobacteriaceae,Meropenem,2018,Israel,0.06,Susceptible,99,96.11650485,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,Israel,0.12,Susceptible,36,36.73469388,36.73469388
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,Israel,0.25,Susceptible,52,53.06122449,89.79591837
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,Israel,0.5,Susceptible,8,8.163265306,97.95918367
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,Israel,1,Susceptible,1,1.020408163,98.97959184
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,Israel,2,Intermediate,1,1.020408163,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2019,Israel,0.5,Susceptible,1,1.020408163,1.020408163
+Escherichia coli,Enterobacteriaceae,Meropenem,2019,Israel,0.06,Susceptible,97,98.97959184,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,Israel,0.12,Susceptible,29,27.88461538,27.88461538
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,Israel,0.25,Susceptible,58,55.76923077,83.65384615
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,Israel,0.5,Susceptible,11,10.57692308,94.23076923
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,Israel,1,Susceptible,4,3.846153846,98.07692308
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,Israel,2,Intermediate,2,1.923076923,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2020,Israel,0.12,Susceptible,2,1.923076923,1.923076923
+Escherichia coli,Enterobacteriaceae,Meropenem,2020,Israel,0.25,Susceptible,1,0.961538462,2.884615385
+Escherichia coli,Enterobacteriaceae,Meropenem,2020,Israel,0.06,Susceptible,101,97.11538462,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,Israel,0.12,Susceptible,57,57,57
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,Israel,0.25,Susceptible,34,34,91
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,Israel,0.5,Susceptible,4,4,95
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,Israel,1,Susceptible,2,2,97
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,Israel,4,Resistant,1,1,98
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,Israel,0.06,Susceptible,2,2,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2021,Israel,0.12,Susceptible,3,3,3
+Escherichia coli,Enterobacteriaceae,Meropenem,2021,Israel,4,Resistant,1,1,4
+Escherichia coli,Enterobacteriaceae,Meropenem,2021,Israel,0.06,Susceptible,96,96,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2005,South Africa,0.25,Susceptible,48,49.48453608,49.48453608
+Escherichia coli,Enterobacteriaceae,Imipenem,2005,South Africa,0.5,Susceptible,45,46.39175258,95.87628866
+Escherichia coli,Enterobacteriaceae,Imipenem,2005,South Africa,1,Susceptible,1,1.030927835,96.90721649
+Escherichia coli,Enterobacteriaceae,Imipenem,2005,South Africa,2,Intermediate,2,2.06185567,98.96907216
+Escherichia coli,Enterobacteriaceae,Imipenem,2005,South Africa,0.06,Susceptible,1,1.030927835,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2006,South Africa,0.25,Susceptible,1,4,4
+Escherichia coli,Enterobacteriaceae,Imipenem,2006,South Africa,0.06,Susceptible,23,92,96
+Escherichia coli,Enterobacteriaceae,Imipenem,2006,South Africa,16,Resistant,1,4,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2006,South Africa,0.12,Susceptible,1,1.315789474,1.315789474
+Escherichia coli,Enterobacteriaceae,Meropenem,2006,South Africa,0.06,Susceptible,75,98.68421053,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,South Africa,0.12,Susceptible,3,3,3
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,South Africa,0.25,Susceptible,4,4,7
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,South Africa,0.5,Susceptible,1,1,8
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,South Africa,1,Susceptible,1,1,9
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,South Africa,2,Intermediate,2,2,11
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,South Africa,4,Resistant,2,2,13
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,South Africa,8,Resistant,5,5,18
+Escherichia coli,Enterobacteriaceae,Meropenem,2007,South Africa,0.06,Susceptible,82,82,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2008,South Africa,0.06,Susceptible,3,100,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2011,South Africa,0.25,Susceptible,3,7.894736842,7.894736842
+Escherichia coli,Enterobacteriaceae,Meropenem,2011,South Africa,0.06,Susceptible,35,92.10526316,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,South Africa,0.06,Susceptible,2,1.869158879,1.869158879
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,South Africa,0.12,Susceptible,41,38.31775701,40.18691589
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,South Africa,0.25,Susceptible,43,40.18691589,80.37383178
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,South Africa,0.5,Susceptible,17,15.88785047,96.26168224
+Escherichia coli,Enterobacteriaceae,Imipenem,2012,South Africa,1,Susceptible,4,3.738317757,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,South Africa,0.015,Susceptible,13,9.027777778,9.027777778
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,South Africa,0.03,Susceptible,76,52.77777778,61.80555556
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,South Africa,0.06,Susceptible,16,11.11111111,72.91666667
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,South Africa,0.12,Susceptible,3,2.083333333,75
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,South Africa,0.25,Susceptible,1,0.694444444,75.69444444
+Escherichia coli,Enterobacteriaceae,Meropenem,2012,South Africa,0.06,Susceptible,35,24.30555556,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,South Africa,0.06,Susceptible,2,1.785714286,1.785714286
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,South Africa,0.12,Susceptible,62,55.35714286,57.14285714
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,South Africa,0.25,Susceptible,44,39.28571429,96.42857143
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,South Africa,0.5,Susceptible,3,2.678571429,99.10714286
+Escherichia coli,Enterobacteriaceae,Imipenem,2013,South Africa,1,Susceptible,1,0.892857143,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,South Africa,0.015,Susceptible,43,31.85185185,31.85185185
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,South Africa,0.03,Susceptible,65,48.14814815,80
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,South Africa,0.06,Susceptible,4,2.962962963,82.96296296
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,South Africa,0.25,Susceptible,1,0.740740741,83.7037037
+Escherichia coli,Enterobacteriaceae,Meropenem,2013,South Africa,0.06,Susceptible,22,16.2962963,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,South Africa,0.12,Susceptible,51,46.78899083,46.78899083
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,South Africa,0.25,Susceptible,50,45.87155963,92.66055046
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,South Africa,0.5,Susceptible,7,6.422018349,99.08256881
+Escherichia coli,Enterobacteriaceae,Imipenem,2014,South Africa,2,Intermediate,1,0.917431193,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,South Africa,0.015,Susceptible,32,29.35779817,29.35779817
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,South Africa,0.03,Susceptible,68,62.3853211,91.74311927
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,South Africa,0.06,Susceptible,7,6.422018349,98.16513761
+Escherichia coli,Enterobacteriaceae,Meropenem,2014,South Africa,0.12,Susceptible,2,1.834862385,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,South Africa,0.12,Susceptible,28,35.44303797,35.44303797
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,South Africa,0.25,Susceptible,43,54.43037975,89.87341772
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,South Africa,0.5,Susceptible,5,6.329113924,96.20253165
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,South Africa,1,Susceptible,1,1.265822785,97.46835443
+Escherichia coli,Enterobacteriaceae,Imipenem,2015,South Africa,2,Intermediate,2,2.53164557,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,South Africa,0.015,Susceptible,16,15.38461538,15.38461538
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,South Africa,0.03,Susceptible,50,48.07692308,63.46153846
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,South Africa,0.06,Susceptible,12,11.53846154,75
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,South Africa,0.12,Susceptible,3,2.884615385,77.88461538
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,South Africa,0.25,Susceptible,1,0.961538462,78.84615385
+Escherichia coli,Enterobacteriaceae,Meropenem,2015,South Africa,0.06,Susceptible,22,21.15384615,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2016,South Africa,0.12,Susceptible,81,57.04225352,57.04225352
+Escherichia coli,Enterobacteriaceae,Imipenem,2016,South Africa,0.25,Susceptible,54,38.02816901,95.07042254
+Escherichia coli,Enterobacteriaceae,Imipenem,2016,South Africa,0.5,Susceptible,6,4.225352113,99.29577465
+Escherichia coli,Enterobacteriaceae,Imipenem,2016,South Africa,1,Susceptible,1,0.704225352,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,South Africa,0.015,Susceptible,12,7.185628743,7.185628743
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,South Africa,0.03,Susceptible,108,64.67065868,71.85628743
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,South Africa,0.06,Susceptible,18,10.77844311,82.63473054
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,South Africa,0.12,Susceptible,4,2.395209581,85.02994012
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,South Africa,0.25,Susceptible,1,0.598802395,85.62874251
+Escherichia coli,Enterobacteriaceae,Meropenem,2016,South Africa,0.06,Susceptible,24,14.37125749,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,South Africa,0.06,Susceptible,11,6.790123457,6.790123457
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,South Africa,0.12,Susceptible,103,63.58024691,70.37037037
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,South Africa,0.25,Susceptible,39,24.07407407,94.44444444
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,South Africa,0.5,Susceptible,5,3.086419753,97.5308642
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,South Africa,2,Intermediate,2,1.234567901,98.7654321
+Escherichia coli,Enterobacteriaceae,Imipenem,2017,South Africa,4,Resistant,2,1.234567901,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,South Africa,0.008,Susceptible,1,0.531914894,0.531914894
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,South Africa,0.015,Susceptible,116,61.70212766,62.23404255
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,South Africa,0.03,Susceptible,40,21.27659574,83.5106383
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,South Africa,0.12,Susceptible,1,0.531914894,84.04255319
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,South Africa,0.25,Susceptible,1,0.531914894,84.57446809
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,South Africa,0.5,Susceptible,4,2.127659574,86.70212766
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,South Africa,2,Intermediate,1,0.531914894,87.23404255
+Escherichia coli,Enterobacteriaceae,Meropenem,2017,South Africa,0.06,Susceptible,24,12.76595745,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,South Africa,0.12,Susceptible,51,48.57142857,48.57142857
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,South Africa,0.25,Susceptible,50,47.61904762,96.19047619
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,South Africa,0.5,Susceptible,2,1.904761905,98.0952381
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,South Africa,1,Susceptible,1,0.952380952,99.04761905
+Escherichia coli,Enterobacteriaceae,Imipenem,2018,South Africa,0.06,Susceptible,1,0.952380952,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2018,South Africa,0.12,Susceptible,6,5.714285714,5.714285714
+Escherichia coli,Enterobacteriaceae,Meropenem,2018,South Africa,0.06,Susceptible,99,94.28571429,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,South Africa,0.12,Susceptible,74,69.1588785,69.1588785
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,South Africa,0.25,Susceptible,28,26.1682243,95.3271028
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,South Africa,0.5,Susceptible,1,0.934579439,96.26168224
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,South Africa,4,Resistant,1,0.934579439,97.19626168
+Escherichia coli,Enterobacteriaceae,Imipenem,2019,South Africa,0.06,Susceptible,3,2.803738318,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2019,South Africa,8,Resistant,1,0.934579439,0.934579439
+Escherichia coli,Enterobacteriaceae,Meropenem,2019,South Africa,0.06,Susceptible,106,99.06542056,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,South Africa,0.12,Susceptible,45,33.83458647,33.83458647
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,South Africa,0.25,Susceptible,76,57.14285714,90.97744361
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,South Africa,0.5,Susceptible,11,8.270676692,99.2481203
+Escherichia coli,Enterobacteriaceae,Imipenem,2020,South Africa,1,Susceptible,1,0.751879699,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2020,South Africa,0.12,Susceptible,1,0.751879699,0.751879699
+Escherichia coli,Enterobacteriaceae,Meropenem,2020,South Africa,0.25,Susceptible,2,1.503759398,2.255639098
+Escherichia coli,Enterobacteriaceae,Meropenem,2020,South Africa,0.5,Susceptible,1,0.751879699,3.007518797
+Escherichia coli,Enterobacteriaceae,Meropenem,2020,South Africa,0.06,Susceptible,129,96.9924812,100
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,South Africa,0.12,Susceptible,48,48.48484848,49.49494949
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,South Africa,0.25,Susceptible,46,46.46464646,95.95959596
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,South Africa,0.5,Susceptible,2,2.02020202,97.97979798
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,South Africa,2,Intermediate,1,1.01010101,98.98989899
+Escherichia coli,Enterobacteriaceae,Imipenem,2021,South Africa,0.06,Susceptible,1,1.01010101,100
+Escherichia coli,Enterobacteriaceae,Meropenem,2021,South Africa,0.25,Susceptible,1,1.01010101,2.02020202
+Escherichia coli,Enterobacteriaceae,Meropenem,2021,South Africa,0.06,Susceptible,97,97.97979798,100
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,Israel,0.12,Susceptible,22,22.91666667,22.91666667
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,Israel,0.25,Susceptible,49,51.04166667,73.95833333
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,Israel,0.5,Susceptible,16,16.66666667,90.625
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,Israel,1,Susceptible,6,6.25,96.875
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,Israel,2,Intermediate,1,1.041666667,97.91666667
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,Israel,8,Resistant,1,1.041666667,98.95833333
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,Israel,0.06,Susceptible,1,1.041666667,100
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,Israel,0.12,Susceptible,3,3.125,3.125
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,Israel,4,Resistant,1,1.041666667,4.166666667
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,Israel,0.06,Susceptible,92,95.83333333,100
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,Israel,0.12,Susceptible,10,14.28571429,14.28571429
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,Israel,0.25,Susceptible,37,52.85714286,67.14285714
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,Israel,0.5,Susceptible,21,30,97.14285714
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,Israel,8,Resistant,2,2.857142857,100
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,Israel,0.12,Susceptible,1,1.428571429,1.428571429
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,Israel,0.25,Susceptible,1,1.428571429,2.857142857
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,Israel,0.06,Susceptible,66,94.28571429,97.14285714
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,Israel,16,Resistant,2,2.857142857,100
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,South Africa,0.12,Susceptible,21,24.13793103,24.13793103
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,South Africa,0.25,Susceptible,16,18.3908046,42.52873563
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,South Africa,0.5,Susceptible,7,8.045977011,50.57471264
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,South Africa,1,Susceptible,4,4.597701149,55.17241379
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,South Africa,2,Intermediate,11,12.64367816,67.81609195
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,South Africa,4,Resistant,6,6.896551724,74.71264368
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,South Africa,8,Resistant,3,3.448275862,78.16091954
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2022,South Africa,8,Resistant,19,21.83908046,100
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,South Africa,0.12,Susceptible,3,3.448275862,3.448275862
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,South Africa,0.25,Susceptible,2,2.298850575,5.747126437
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,South Africa,0.5,Susceptible,3,3.448275862,9.195402299
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,South Africa,1,Susceptible,5,5.747126437,14.94252874
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,South Africa,16,Resistant,12,13.79310345,28.73563218
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,South Africa,0.06,Susceptible,39,44.82758621,73.56321839
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2022,South Africa,16,Resistant,23,26.43678161,100
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,South Africa,0.12,Susceptible,12,12.24489796,12.24489796
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,South Africa,0.25,Susceptible,20,20.40816327,32.65306122
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,South Africa,0.5,Susceptible,13,13.26530612,45.91836735
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,South Africa,1,Susceptible,11,11.2244898,57.14285714
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,South Africa,2,Intermediate,2,2.040816327,59.18367347
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,South Africa,4,Resistant,6,6.12244898,65.30612245
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,South Africa,8,Resistant,5,5.102040816,70.40816327
+Klebsiella pneumoniae,Enterobacterales,Imipenem,2023,South Africa,8,Resistant,29,29.59183673,100
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,0.12,Susceptible,1,1.020408163,1.020408163
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,0.25,Susceptible,3,3.06122449,4.081632653
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,0.5,Susceptible,8,8.163265306,12.24489796
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,1,Susceptible,6,6.12244898,18.36734694
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,16,Resistant,7,7.142857143,25.51020408
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,2,Intermediate,3,3.06122449,28.57142857
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,4,Resistant,1,1.020408163,29.59183673
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,8,Resistant,2,2.040816327,31.63265306
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,0.06,Susceptible,40,40.81632653,72.44897959
+Klebsiella pneumoniae,Enterobacterales,Meropenem,2023,South Africa,16,Resistant,27,27.55102041,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2005,Israel,0.12,Susceptible,2,33.33333333,33.33333333
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2005,Israel,16,Resistant,1,16.66666667,50
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2005,Israel,0.06,Susceptible,2,33.33333333,83.33333333
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2005,Israel,16,Resistant,1,16.66666667,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2006,Israel,0.12,Susceptible,9,25.71428571,25.71428571
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2006,Israel,0.25,Susceptible,1,2.857142857,28.57142857
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2006,Israel,0.06,Susceptible,21,60,88.57142857
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2006,Israel,16,Resistant,4,11.42857143,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,0.12,Susceptible,9,11.53846154,11.53846154
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,0.25,Susceptible,3,3.846153846,15.38461538
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,0.5,Susceptible,4,5.128205128,20.51282051
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,1,Susceptible,1,1.282051282,21.79487179
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,16,Resistant,1,1.282051282,23.07692308
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,2,Intermediate,3,3.846153846,26.92307692
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,8,Resistant,1,1.282051282,28.20512821
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,0.06,Susceptible,41,52.56410256,80.76923077
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,Israel,16,Resistant,15,19.23076923,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2008,Israel,0.12,Susceptible,3,2.325581395,2.325581395
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2008,Israel,0.25,Susceptible,6,4.651162791,6.976744186
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2008,Israel,0.5,Susceptible,2,1.550387597,8.527131783
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2008,Israel,2,Intermediate,1,0.775193798,9.302325581
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2008,Israel,4,Resistant,1,0.775193798,10.07751938
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2008,Israel,0.06,Susceptible,90,69.76744186,79.84496124
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2008,Israel,16,Resistant,26,20.15503876,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2009,Israel,0.12,Susceptible,5,2.840909091,2.840909091
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2009,Israel,0.25,Susceptible,3,1.704545455,4.545454545
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2009,Israel,0.5,Susceptible,1,0.568181818,5.113636364
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2009,Israel,1,Susceptible,3,1.704545455,6.818181818
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2009,Israel,4,Resistant,1,0.568181818,7.386363636
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2009,Israel,0.06,Susceptible,150,85.22727273,92.61363636
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2009,Israel,16,Resistant,13,7.386363636,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2010,Israel,0.12,Susceptible,15,7.772020725,7.772020725
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2010,Israel,0.25,Susceptible,2,1.03626943,8.808290155
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2010,Israel,16,Resistant,2,1.03626943,9.844559585
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2010,Israel,2,Intermediate,1,0.518134715,10.3626943
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2010,Israel,4,Resistant,2,1.03626943,11.39896373
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2010,Israel,8,Resistant,2,1.03626943,12.43523316
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2010,Israel,0.06,Susceptible,155,80.31088083,92.74611399
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2010,Israel,16,Resistant,14,7.25388601,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,Israel,0.12,Susceptible,9,13.04347826,13.04347826
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,Israel,0.25,Susceptible,29,42.02898551,55.07246377
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,Israel,0.5,Susceptible,14,20.28985507,75.36231884
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,Israel,1,Susceptible,8,11.5942029,86.95652174
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,Israel,2,Intermediate,1,1.449275362,88.4057971
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,Israel,8,Resistant,5,7.246376812,95.65217391
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,Israel,8,Resistant,3,4.347826087,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,Israel,0.015,Susceptible,1,1.449275362,1.449275362
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,Israel,0.03,Susceptible,36,52.17391304,53.62318841
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,Israel,0.06,Susceptible,21,30.43478261,84.05797101
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,Israel,0.12,Susceptible,1,1.449275362,85.50724638
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,Israel,0.5,Susceptible,1,1.449275362,86.95652174
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,Israel,8,Resistant,3,4.347826087,91.30434783
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,Israel,0.004,Susceptible,1,1.449275362,92.75362319
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,Israel,8,Resistant,5,7.246376812,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,Israel,0.06,Susceptible,1,0.970873786,0.970873786
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,Israel,0.12,Susceptible,27,26.21359223,27.18446602
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,Israel,0.25,Susceptible,60,58.25242718,85.4368932
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,Israel,0.5,Susceptible,8,7.766990291,93.2038835
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,Israel,2,Intermediate,2,1.941747573,95.14563107
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,Israel,8,Resistant,1,0.970873786,96.11650485
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,Israel,8,Resistant,4,3.883495146,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,Israel,0.015,Susceptible,3,2.912621359,2.912621359
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,Israel,0.03,Susceptible,71,68.93203883,71.84466019
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,Israel,0.06,Susceptible,18,17.47572816,89.32038835
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,Israel,0.12,Susceptible,6,5.825242718,95.14563107
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,Israel,0.25,Susceptible,1,0.970873786,96.11650485
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,Israel,8,Resistant,1,0.970873786,97.08737864
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,Israel,8,Resistant,3,2.912621359,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,Israel,0.12,Susceptible,27,19.42446043,19.42446043
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,Israel,0.25,Susceptible,87,62.58992806,82.01438849
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,Israel,0.5,Susceptible,15,10.79136691,92.8057554
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,Israel,1,Susceptible,6,4.316546763,97.12230216
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,Israel,4,Resistant,1,0.71942446,97.84172662
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,Israel,8,Resistant,3,2.158273381,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,Israel,0.03,Susceptible,54,38.84892086,38.84892086
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,Israel,0.06,Susceptible,72,51.79856115,90.64748201
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,Israel,0.12,Susceptible,9,6.474820144,97.12230216
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,Israel,2,Intermediate,1,0.71942446,97.84172662
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,Israel,8,Resistant,3,2.158273381,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,Israel,0.06,Susceptible,1,0.934579439,0.934579439
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,Israel,0.12,Susceptible,22,20.56074766,21.4953271
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,Israel,0.25,Susceptible,55,51.40186916,72.89719626
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,Israel,0.5,Susceptible,22,20.56074766,93.45794393
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,Israel,1,Susceptible,5,4.672897196,98.13084112
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,Israel,8,Resistant,1,0.934579439,99.06542056
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,Israel,8,Resistant,1,0.934579439,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,Israel,0.03,Susceptible,35,32.71028037,32.71028037
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,Israel,0.06,Susceptible,58,54.20560748,86.91588785
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,Israel,0.12,Susceptible,11,10.28037383,97.19626168
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,Israel,0.5,Susceptible,1,0.934579439,98.13084112
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,Israel,8,Resistant,2,1.869158879,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,Israel,0.12,Susceptible,7,5.882352941,5.882352941
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,Israel,0.25,Susceptible,71,59.66386555,65.54621849
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,Israel,0.5,Susceptible,33,27.73109244,93.27731092
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,Israel,1,Susceptible,5,4.201680672,97.4789916
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,Israel,2,Intermediate,3,2.521008403,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,Israel,0.03,Susceptible,27,22.68907563,22.68907563
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,Israel,0.06,Susceptible,72,60.50420168,83.19327731
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,Israel,0.12,Susceptible,17,14.28571429,97.4789916
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,Israel,0.25,Susceptible,2,1.680672269,99.15966387
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,Israel,0.5,Susceptible,1,0.840336134,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,Israel,0.12,Susceptible,51,35.91549296,35.91549296
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,Israel,0.25,Susceptible,60,42.25352113,78.16901408
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,Israel,0.5,Susceptible,14,9.85915493,88.02816901
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,Israel,1,Susceptible,11,7.746478873,95.77464789
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,Israel,2,Intermediate,1,0.704225352,96.47887324
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,Israel,8,Resistant,2,1.408450704,97.88732394
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,Israel,0.03,Susceptible,1,0.704225352,98.5915493
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,Israel,8,Resistant,2,1.408450704,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,Israel,0.015,Susceptible,5,3.521126761,3.521126761
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,Israel,0.03,Susceptible,102,71.83098592,75.35211268
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,Israel,0.06,Susceptible,24,16.90140845,92.25352113
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,Israel,0.12,Susceptible,3,2.112676056,94.36619718
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,Israel,0.25,Susceptible,2,1.408450704,95.77464789
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,Israel,8,Resistant,1,0.704225352,96.47887324
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,Israel,0.004,Susceptible,1,0.704225352,97.18309859
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,Israel,8,Resistant,4,2.816901408,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,Israel,0.12,Susceptible,14,15.2173913,15.2173913
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,Israel,0.25,Susceptible,54,58.69565217,73.91304348
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,Israel,0.5,Susceptible,18,19.56521739,93.47826087
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,Israel,1,Susceptible,3,3.260869565,96.73913043
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,Israel,2,Intermediate,1,1.086956522,97.82608696
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,Israel,8,Resistant,1,1.086956522,98.91304348
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,Israel,8,Resistant,1,1.086956522,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,Israel,0.12,Susceptible,5,5.434782609,5.434782609
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,Israel,0.5,Susceptible,1,1.086956522,6.52173913
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,Israel,16,Resistant,1,1.086956522,7.608695652
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,Israel,2,Intermediate,2,2.173913043,9.782608696
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,Israel,8,Resistant,1,1.086956522,10.86956522
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,Israel,0.06,Susceptible,80,86.95652174,97.82608696
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,Israel,16,Resistant,2,2.173913043,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,Israel,0.12,Susceptible,37,34.57943925,34.57943925
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,Israel,0.25,Susceptible,46,42.99065421,77.57009346
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,Israel,0.5,Susceptible,15,14.01869159,91.58878505
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,Israel,1,Susceptible,5,4.672897196,96.26168224
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,Israel,2,Intermediate,1,0.934579439,97.19626168
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,Israel,0.06,Susceptible,1,0.934579439,98.13084112
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,Israel,8,Resistant,2,1.869158879,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,Israel,0.12,Susceptible,6,5.607476636,5.607476636
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,Israel,0.25,Susceptible,2,1.869158879,7.476635514
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,Israel,16,Resistant,1,0.934579439,8.411214953
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,Israel,0.06,Susceptible,96,89.71962617,98.13084112
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,Israel,16,Resistant,2,1.869158879,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,Israel,0.12,Susceptible,15,13.15789474,13.15789474
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,Israel,0.25,Susceptible,67,58.77192982,71.92982456
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,Israel,0.5,Susceptible,21,18.42105263,90.35087719
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,Israel,1,Susceptible,8,7.01754386,97.36842105
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,Israel,2,Intermediate,2,1.754385965,99.12280702
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,Israel,8,Resistant,1,0.877192982,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,Israel,0.12,Susceptible,3,2.631578947,2.631578947
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,Israel,0.25,Susceptible,1,0.877192982,3.50877193
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,Israel,0.5,Susceptible,1,0.877192982,4.385964912
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,Israel,16,Resistant,1,0.877192982,5.263157895
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,Israel,0.06,Susceptible,108,94.73684211,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,Israel,0.12,Susceptible,41,33.60655738,33.60655738
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,Israel,0.25,Susceptible,63,51.63934426,85.24590164
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,Israel,0.5,Susceptible,14,11.47540984,96.72131148
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,Israel,1,Susceptible,1,0.819672131,97.54098361
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,Israel,2,Intermediate,1,0.819672131,98.36065574
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,Israel,8,Resistant,1,0.819672131,99.18032787
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,Israel,0.06,Susceptible,1,0.819672131,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,Israel,0.12,Susceptible,4,3.278688525,3.278688525
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,Israel,0.25,Susceptible,1,0.819672131,4.098360656
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,Israel,8,Resistant,1,0.819672131,4.918032787
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,Israel,0.06,Susceptible,116,95.08196721,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2005,South Africa,0.25,Susceptible,31,34.44444444,34.44444444
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2005,South Africa,0.5,Susceptible,42,46.66666667,81.11111111
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2005,South Africa,1,Susceptible,11,12.22222222,93.33333333
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2005,South Africa,2,Intermediate,4,4.444444444,97.77777778
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2005,South Africa,4,Resistant,1,1.111111111,98.88888889
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2005,South Africa,0.06,Susceptible,1,1.111111111,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2005,South Africa,0.06,Susceptible,4,100,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2006,South Africa,0.12,Susceptible,6,25,25
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2006,South Africa,0.25,Susceptible,1,4.166666667,29.16666667
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2006,South Africa,0.5,Susceptible,1,4.166666667,33.33333333
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2006,South Africa,0.06,Susceptible,15,62.5,95.83333333
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2006,South Africa,16,Resistant,1,4.166666667,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2006,South Africa,0.12,Susceptible,24,37.5,37.5
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2006,South Africa,0.5,Susceptible,1,1.5625,39.0625
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2006,South Africa,4,Resistant,1,1.5625,40.625
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2006,South Africa,0.06,Susceptible,38,59.375,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,South Africa,0.12,Susceptible,10,9.090909091,9.090909091
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,South Africa,0.25,Susceptible,3,2.727272727,11.81818182
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,South Africa,0.5,Susceptible,1,0.909090909,12.72727273
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,South Africa,16,Resistant,13,11.81818182,24.54545455
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,South Africa,2,Intermediate,1,0.909090909,25.45454545
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,South Africa,8,Resistant,2,1.818181818,27.27272727
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,South Africa,0.06,Susceptible,74,67.27272727,94.54545455
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2007,South Africa,16,Resistant,6,5.454545455,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2011,South Africa,0.12,Susceptible,7,17.07317073,17.07317073
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2011,South Africa,0.06,Susceptible,33,80.48780488,97.56097561
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2011,South Africa,16,Resistant,1,2.43902439,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,South Africa,0.12,Susceptible,29,37.17948718,37.17948718
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,South Africa,0.25,Susceptible,29,37.17948718,74.35897436
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,South Africa,0.5,Susceptible,9,11.53846154,85.8974359
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,South Africa,1,Susceptible,9,11.53846154,97.43589744
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2012,South Africa,2,Intermediate,2,2.564102564,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,South Africa,0.015,Susceptible,1,1.041666667,1.041666667
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,South Africa,0.03,Susceptible,37,38.54166667,39.58333333
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,South Africa,0.06,Susceptible,36,37.5,77.08333333
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,South Africa,0.12,Susceptible,10,10.41666667,87.5
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,South Africa,0.5,Susceptible,1,1.041666667,88.54166667
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2012,South Africa,0.06,Susceptible,11,11.45833333,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,South Africa,0.12,Susceptible,29,40.84507042,40.84507042
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,South Africa,0.25,Susceptible,30,42.25352113,83.09859155
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,South Africa,0.5,Susceptible,5,7.042253521,90.14084507
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,South Africa,1,Susceptible,5,7.042253521,97.18309859
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,South Africa,2,Intermediate,1,1.408450704,98.5915493
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2013,South Africa,4,Resistant,1,1.408450704,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,0.03,Susceptible,49,52.12765957,52.12765957
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,0.06,Susceptible,17,18.08510638,70.21276596
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,0.12,Susceptible,14,14.89361702,85.10638298
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,0.25,Susceptible,1,1.063829787,86.17021277
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,1,Susceptible,2,2.127659574,88.29787234
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,2,Intermediate,1,1.063829787,89.36170213
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,4,Resistant,1,1.063829787,90.42553191
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,8,Resistant,3,3.191489362,93.61702128
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2013,South Africa,0.06,Susceptible,6,6.382978723,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,South Africa,0.06,Susceptible,1,1.01010101,1.01010101
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,South Africa,0.12,Susceptible,18,18.18181818,19.19191919
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,South Africa,0.25,Susceptible,62,62.62626263,81.81818182
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,South Africa,0.5,Susceptible,13,13.13131313,94.94949495
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,South Africa,1,Susceptible,4,4.04040404,98.98989899
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2014,South Africa,8,Resistant,1,1.01010101,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,South Africa,0.015,Susceptible,1,1.01010101,1.01010101
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,South Africa,0.03,Susceptible,62,62.62626263,63.63636364
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,South Africa,0.06,Susceptible,30,30.3030303,93.93939394
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,South Africa,0.12,Susceptible,1,1.01010101,94.94949495
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,South Africa,0.25,Susceptible,3,3.03030303,97.97979798
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,South Africa,2,Intermediate,1,1.01010101,98.98989899
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2014,South Africa,8,Resistant,1,1.01010101,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,South Africa,0.12,Susceptible,7,8.333333333,8.333333333
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,South Africa,0.25,Susceptible,49,58.33333333,66.66666667
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,South Africa,0.5,Susceptible,19,22.61904762,89.28571429
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,South Africa,1,Susceptible,6,7.142857143,96.42857143
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,South Africa,2,Intermediate,1,1.19047619,97.61904762
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2015,South Africa,8,Resistant,2,2.380952381,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,South Africa,0.015,Susceptible,2,1.834862385,1.834862385
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,South Africa,0.03,Susceptible,35,32.11009174,33.94495413
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,South Africa,0.06,Susceptible,42,38.53211009,72.47706422
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,South Africa,0.12,Susceptible,13,11.9266055,84.40366972
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,South Africa,2,Intermediate,1,0.917431193,85.32110092
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,South Africa,4,Resistant,1,0.917431193,86.23853211
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,South Africa,0.06,Susceptible,13,11.9266055,98.16513761
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2015,South Africa,8,Resistant,2,1.834862385,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,South Africa,0.12,Susceptible,24,17.77777778,17.77777778
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,South Africa,0.25,Susceptible,65,48.14814815,65.92592593
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,South Africa,0.5,Susceptible,21,15.55555556,81.48148148
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,South Africa,1,Susceptible,15,11.11111111,92.59259259
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,South Africa,2,Intermediate,5,3.703703704,96.2962963
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,South Africa,4,Resistant,3,2.222222222,98.51851852
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2016,South Africa,8,Resistant,2,1.481481481,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,0.03,Susceptible,33,22,22
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,0.06,Susceptible,78,52,74
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,0.12,Susceptible,9,6,80
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,0.25,Susceptible,1,0.666666667,80.66666667
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,0.5,Susceptible,1,0.666666667,81.33333333
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,1,Susceptible,8,5.333333333,86.66666667
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,2,Intermediate,4,2.666666667,89.33333333
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,0.06,Susceptible,14,9.333333333,98.66666667
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2016,South Africa,8,Resistant,2,1.333333333,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,0.06,Susceptible,1,0.680272109,0.680272109
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,0.12,Susceptible,49,33.33333333,34.01360544
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,0.25,Susceptible,52,35.37414966,69.3877551
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,0.5,Susceptible,12,8.163265306,77.55102041
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,1,Susceptible,13,8.843537415,86.39455782
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,2,Intermediate,8,5.442176871,91.83673469
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,4,Resistant,3,2.040816327,93.87755102
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,8,Resistant,1,0.680272109,94.55782313
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2017,South Africa,8,Resistant,8,5.442176871,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,0.015,Susceptible,7,4.21686747,4.21686747
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,0.03,Susceptible,98,59.03614458,63.25301205
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,0.06,Susceptible,13,7.831325301,71.08433735
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,0.12,Susceptible,6,3.614457831,74.69879518
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,0.25,Susceptible,5,3.012048193,77.71084337
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,0.5,Susceptible,5,3.012048193,80.72289157
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,1,Susceptible,6,3.614457831,84.3373494
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,16,Resistant,1,0.602409639,84.93975904
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,2,Intermediate,4,2.409638554,87.34939759
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,8,Resistant,3,1.807228916,89.15662651
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,0.06,Susceptible,9,5.421686747,94.57831325
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2017,South Africa,8,Resistant,9,5.421686747,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,0.12,Susceptible,10,11.9047619,11.9047619
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,0.25,Susceptible,40,47.61904762,59.52380952
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,0.5,Susceptible,13,15.47619048,75
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,1,Susceptible,6,7.142857143,82.14285714
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,2,Intermediate,6,7.142857143,89.28571429
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,4,Resistant,4,4.761904762,94.04761905
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,8,Resistant,3,3.571428571,97.61904762
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,0.06,Susceptible,1,1.19047619,98.80952381
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2018,South Africa,8,Resistant,1,1.19047619,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,0.12,Susceptible,3,3.571428571,3.571428571
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,0.25,Susceptible,1,1.19047619,4.761904762
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,0.5,Susceptible,5,5.952380952,10.71428571
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,1,Susceptible,5,5.952380952,16.66666667
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,2,Intermediate,2,2.380952381,19.04761905
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,4,Resistant,5,5.952380952,25
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,8,Resistant,1,1.19047619,26.19047619
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,0.06,Susceptible,59,70.23809524,96.42857143
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2018,South Africa,16,Resistant,3,3.571428571,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,South Africa,0.12,Susceptible,33,30.55555556,30.55555556
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,South Africa,0.25,Susceptible,36,33.33333333,63.88888889
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,South Africa,0.5,Susceptible,6,5.555555556,69.44444444
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,South Africa,1,Susceptible,14,12.96296296,82.40740741
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,South Africa,2,Intermediate,6,5.555555556,87.96296296
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,South Africa,4,Resistant,2,1.851851852,89.81481481
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,South Africa,8,Resistant,3,2.777777778,92.59259259
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2019,South Africa,8,Resistant,8,7.407407407,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,0.12,Susceptible,1,0.925925926,0.925925926
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,0.25,Susceptible,1,0.925925926,1.851851852
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,0.5,Susceptible,2,1.851851852,3.703703704
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,1,Susceptible,10,9.259259259,12.96296296
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,2,Intermediate,2,1.851851852,14.81481481
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,4,Resistant,1,0.925925926,15.74074074
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,8,Resistant,1,0.925925926,16.66666667
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,0.06,Susceptible,77,71.2962963,87.96296296
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2019,South Africa,16,Resistant,13,12.03703704,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,South Africa,0.12,Susceptible,9,6.040268456,6.040268456
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,South Africa,0.25,Susceptible,56,37.58389262,43.62416107
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,South Africa,0.5,Susceptible,26,17.44966443,61.0738255
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,South Africa,1,Susceptible,10,6.711409396,67.7852349
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,South Africa,2,Intermediate,13,8.724832215,76.51006711
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,South Africa,4,Resistant,14,9.395973154,85.90604027
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,South Africa,8,Resistant,11,7.382550336,93.2885906
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2020,South Africa,8,Resistant,10,6.711409396,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,0.12,Susceptible,2,1.342281879,1.342281879
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,0.25,Susceptible,5,3.355704698,4.697986577
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,0.5,Susceptible,11,7.382550336,12.08053691
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,1,Susceptible,11,7.382550336,19.46308725
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,16,Resistant,11,7.382550336,26.84563758
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,2,Intermediate,2,1.342281879,28.18791946
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,4,Resistant,1,0.67114094,28.8590604
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,8,Resistant,1,0.67114094,29.53020134
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,0.06,Susceptible,89,59.73154362,89.26174497
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2020,South Africa,16,Resistant,16,10.73825503,100
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,South Africa,0.12,Susceptible,16,14.28571429,14.28571429
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,South Africa,0.25,Susceptible,37,33.03571429,47.32142857
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,South Africa,0.5,Susceptible,13,11.60714286,58.92857143
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,South Africa,1,Susceptible,6,5.357142857,64.28571429
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,South Africa,2,Intermediate,16,14.28571429,78.57142857
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,South Africa,4,Resistant,3,2.678571429,81.25
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,South Africa,8,Resistant,3,2.678571429,83.92857143
+Klebsiella pneumoniae,Enterobacteriaceae,Imipenem,2021,South Africa,8,Resistant,18,16.07142857,100
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,0.12,Susceptible,1,0.892857143,0.892857143
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,0.25,Susceptible,5,4.464285714,5.357142857
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,0.5,Susceptible,4,3.571428571,8.928571429
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,1,Susceptible,15,13.39285714,22.32142857
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,16,Resistant,3,2.678571429,25
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,2,Intermediate,3,2.678571429,27.67857143
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,4,Resistant,2,1.785714286,29.46428571
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,0.06,Susceptible,58,51.78571429,81.25
+Klebsiella pneumoniae,Enterobacteriaceae,Meropenem,2021,South Africa,16,Resistant,21,18.75,100

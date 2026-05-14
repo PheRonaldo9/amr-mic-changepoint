@@ -1,0 +1,9 @@
+pathogen,antimicrobial,country,n_years,tau,p_value,trend,slope
+Escherichia coli,Imipenem,Israel,12,0.2879,0.18491348621540382,no trend,0.07209755303824306
+Escherichia coli,Imipenem,South Africa,12,0.0152,1.0,no trend,0.0
+Escherichia coli,Meropenem,Israel,11,0.2364,0.3244841021877942,no trend,0.009259259259259273
+Escherichia coli,Meropenem,South Africa,9,,,insufficient data,
+Klebsiella pneumoniae,Imipenem,Israel,12,-0.4394,0.054284238516035366,no trend,-0.3190858207593338
+Klebsiella pneumoniae,Imipenem,South Africa,12,0.9394,2.877817991331355e-05,increasing,3.1645503145644938
+Klebsiella pneumoniae,Meropenem,Israel,12,-0.303,0.19261627432960227,no trend,-0.20595328950808856
+Klebsiella pneumoniae,Meropenem,South Africa,12,0.8485,0.00016227556647607777,increasing,3.3801551559526795

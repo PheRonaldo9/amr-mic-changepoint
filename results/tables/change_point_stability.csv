@@ -1,0 +1,57 @@
+pathogen,antimicrobial,country,feature,primary_change_point_year,bootstrap_stability_pm1yr,n_bootstraps
+Escherichia coli,Imipenem,Israel,p75_log2,,,500
+Escherichia coli,Imipenem,Israel,p85_log2,,,500
+Escherichia coli,Imipenem,Israel,p90_log2,2019.0,0.728,500
+Escherichia coli,Imipenem,Israel,p95_log2,2020.0,0.452,500
+Escherichia coli,Imipenem,Israel,p97_log2,,,500
+Escherichia coli,Imipenem,Israel,gmean_log2,2020.0,0.344,500
+Escherichia coli,Imipenem,Israel,iqr_log2,,,500
+Escherichia coli,Imipenem,South Africa,p75_log2,,,500
+Escherichia coli,Imipenem,South Africa,p85_log2,,,500
+Escherichia coli,Imipenem,South Africa,p90_log2,,,500
+Escherichia coli,Imipenem,South Africa,p95_log2,2022.0,0.468,500
+Escherichia coli,Imipenem,South Africa,p97_log2,,,500
+Escherichia coli,Imipenem,South Africa,gmean_log2,2016.0,0.384,500
+Escherichia coli,Imipenem,South Africa,iqr_log2,2018.0,0.702,500
+Escherichia coli,Meropenem,Israel,p75_log2,2018.0,0.61,500
+Escherichia coli,Meropenem,Israel,p85_log2,2018.0,0.642,500
+Escherichia coli,Meropenem,Israel,p90_log2,2018.0,0.646,500
+Escherichia coli,Meropenem,Israel,p95_log2,2018.0,0.704,500
+Escherichia coli,Meropenem,Israel,p97_log2,2018.0,0.642,500
+Escherichia coli,Meropenem,Israel,gmean_log2,2018.0,0.734,500
+Escherichia coli,Meropenem,Israel,iqr_log2,2018.0,0.342,500
+Escherichia coli,Meropenem,South Africa,p75_log2,2020.0,0.598,500
+Escherichia coli,Meropenem,South Africa,p85_log2,2017.0,0.592,500
+Escherichia coli,Meropenem,South Africa,p90_log2,2017.0,0.628,500
+Escherichia coli,Meropenem,South Africa,p95_log2,2017.0,0.604,500
+Escherichia coli,Meropenem,South Africa,p97_log2,2017.0,0.59,500
+Escherichia coli,Meropenem,South Africa,gmean_log2,2020.0,0.792,500
+Escherichia coli,Meropenem,South Africa,iqr_log2,2020.0,0.778,500
+Klebsiella pneumoniae,Imipenem,Israel,p75_log2,,,500
+Klebsiella pneumoniae,Imipenem,Israel,p85_log2,2014.0,0.558,500
+Klebsiella pneumoniae,Imipenem,Israel,p90_log2,2014.0,0.464,500
+Klebsiella pneumoniae,Imipenem,Israel,p95_log2,2014.0,0.674,500
+Klebsiella pneumoniae,Imipenem,Israel,p97_log2,2014.0,0.39,500
+Klebsiella pneumoniae,Imipenem,Israel,gmean_log2,2016.0,0.31,500
+Klebsiella pneumoniae,Imipenem,Israel,iqr_log2,2017.0,0.382,500
+Klebsiella pneumoniae,Imipenem,South Africa,p75_log2,2019.0,0.864,500
+Klebsiella pneumoniae,Imipenem,South Africa,p85_log2,2016.0,0.54,500
+Klebsiella pneumoniae,Imipenem,South Africa,p90_log2,2017.0,0.742,500
+Klebsiella pneumoniae,Imipenem,South Africa,p95_log2,2017.0,0.908,500
+Klebsiella pneumoniae,Imipenem,South Africa,p97_log2,2015.0,0.59,500
+Klebsiella pneumoniae,Imipenem,South Africa,gmean_log2,2015.0,0.62,500
+Klebsiella pneumoniae,Imipenem,South Africa,iqr_log2,2019.0,0.74,500
+Klebsiella pneumoniae,Meropenem,Israel,p75_log2,2018.0,0.926,500
+Klebsiella pneumoniae,Meropenem,Israel,p85_log2,2018.0,0.91,500
+Klebsiella pneumoniae,Meropenem,Israel,p90_log2,2018.0,0.858,500
+Klebsiella pneumoniae,Meropenem,Israel,p95_log2,2018.0,0.856,500
+Klebsiella pneumoniae,Meropenem,Israel,p97_log2,2014.0,0.408,500
+Klebsiella pneumoniae,Meropenem,Israel,gmean_log2,2018.0,0.666,500
+Klebsiella pneumoniae,Meropenem,Israel,iqr_log2,2016.0,0.846,500
+Klebsiella pneumoniae,Meropenem,South Africa,p75_log2,2018.0,0.884,500
+Klebsiella pneumoniae,Meropenem,South Africa,p85_log2,2015.0,0.728,500
+Klebsiella pneumoniae,Meropenem,South Africa,p90_log2,2015.0,0.584,500
+Klebsiella pneumoniae,Meropenem,South Africa,p95_log2,2015.0,0.354,500
+Klebsiella pneumoniae,Meropenem,South Africa,p97_log2,2015.0,0.408,500
+Klebsiella pneumoniae,Meropenem,South Africa,gmean_log2,2018.0,0.878,500
+Klebsiella pneumoniae,Meropenem,South Africa,iqr_log2,2016.0,0.252,500

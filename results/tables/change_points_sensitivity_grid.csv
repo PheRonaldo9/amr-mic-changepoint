@@ -1,0 +1,281 @@
+pathogen,antimicrobial,country,feature,penalty,change_point_years,n_change_points
+Escherichia coli,Imipenem,Israel,p75_log2,0.5,,0
+Escherichia coli,Imipenem,Israel,p75_log2,1.0,,0
+Escherichia coli,Imipenem,Israel,p75_log2,2.0,,0
+Escherichia coli,Imipenem,Israel,p75_log2,3.0,,0
+Escherichia coli,Imipenem,Israel,p75_log2,5.0,,0
+Escherichia coli,Imipenem,Israel,p85_log2,0.5,,0
+Escherichia coli,Imipenem,Israel,p85_log2,1.0,,0
+Escherichia coli,Imipenem,Israel,p85_log2,2.0,,0
+Escherichia coli,Imipenem,Israel,p85_log2,3.0,,0
+Escherichia coli,Imipenem,Israel,p85_log2,5.0,,0
+Escherichia coli,Imipenem,Israel,p90_log2,0.5,2019,1
+Escherichia coli,Imipenem,Israel,p90_log2,1.0,2019,1
+Escherichia coli,Imipenem,Israel,p90_log2,2.0,,0
+Escherichia coli,Imipenem,Israel,p90_log2,3.0,,0
+Escherichia coli,Imipenem,Israel,p90_log2,5.0,,0
+Escherichia coli,Imipenem,Israel,p95_log2,0.5,2020,1
+Escherichia coli,Imipenem,Israel,p95_log2,1.0,,0
+Escherichia coli,Imipenem,Israel,p95_log2,2.0,,0
+Escherichia coli,Imipenem,Israel,p95_log2,3.0,,0
+Escherichia coli,Imipenem,Israel,p95_log2,5.0,,0
+Escherichia coli,Imipenem,Israel,p97_log2,0.5,2014;2020;2022,3
+Escherichia coli,Imipenem,Israel,p97_log2,1.0,2014;2020,2
+Escherichia coli,Imipenem,Israel,p97_log2,2.0,,0
+Escherichia coli,Imipenem,Israel,p97_log2,3.0,,0
+Escherichia coli,Imipenem,Israel,p97_log2,5.0,,0
+Escherichia coli,Imipenem,Israel,gmean_log2,0.5,2014;2016;2018;2020;2022,5
+Escherichia coli,Imipenem,Israel,gmean_log2,1.0,,0
+Escherichia coli,Imipenem,Israel,gmean_log2,2.0,,0
+Escherichia coli,Imipenem,Israel,gmean_log2,3.0,,0
+Escherichia coli,Imipenem,Israel,gmean_log2,5.0,,0
+Escherichia coli,Imipenem,Israel,iqr_log2,0.5,,0
+Escherichia coli,Imipenem,Israel,iqr_log2,1.0,,0
+Escherichia coli,Imipenem,Israel,iqr_log2,2.0,,0
+Escherichia coli,Imipenem,Israel,iqr_log2,3.0,,0
+Escherichia coli,Imipenem,Israel,iqr_log2,5.0,,0
+Escherichia coli,Imipenem,South Africa,p75_log2,0.5,,0
+Escherichia coli,Imipenem,South Africa,p75_log2,1.0,,0
+Escherichia coli,Imipenem,South Africa,p75_log2,2.0,,0
+Escherichia coli,Imipenem,South Africa,p75_log2,3.0,,0
+Escherichia coli,Imipenem,South Africa,p75_log2,5.0,,0
+Escherichia coli,Imipenem,South Africa,p85_log2,0.5,2014,1
+Escherichia coli,Imipenem,South Africa,p85_log2,1.0,,0
+Escherichia coli,Imipenem,South Africa,p85_log2,2.0,,0
+Escherichia coli,Imipenem,South Africa,p85_log2,3.0,,0
+Escherichia coli,Imipenem,South Africa,p85_log2,5.0,,0
+Escherichia coli,Imipenem,South Africa,p90_log2,0.5,,0
+Escherichia coli,Imipenem,South Africa,p90_log2,1.0,,0
+Escherichia coli,Imipenem,South Africa,p90_log2,2.0,,0
+Escherichia coli,Imipenem,South Africa,p90_log2,3.0,,0
+Escherichia coli,Imipenem,South Africa,p90_log2,5.0,,0
+Escherichia coli,Imipenem,South Africa,p95_log2,0.5,2016;2022,2
+Escherichia coli,Imipenem,South Africa,p95_log2,1.0,,0
+Escherichia coli,Imipenem,South Africa,p95_log2,2.0,,0
+Escherichia coli,Imipenem,South Africa,p95_log2,3.0,,0
+Escherichia coli,Imipenem,South Africa,p95_log2,5.0,,0
+Escherichia coli,Imipenem,South Africa,p97_log2,0.5,,0
+Escherichia coli,Imipenem,South Africa,p97_log2,1.0,,0
+Escherichia coli,Imipenem,South Africa,p97_log2,2.0,,0
+Escherichia coli,Imipenem,South Africa,p97_log2,3.0,,0
+Escherichia coli,Imipenem,South Africa,p97_log2,5.0,,0
+Escherichia coli,Imipenem,South Africa,gmean_log2,0.5,2016;2020,2
+Escherichia coli,Imipenem,South Africa,gmean_log2,1.0,,0
+Escherichia coli,Imipenem,South Africa,gmean_log2,2.0,,0
+Escherichia coli,Imipenem,South Africa,gmean_log2,3.0,,0
+Escherichia coli,Imipenem,South Africa,gmean_log2,5.0,,0
+Escherichia coli,Imipenem,South Africa,iqr_log2,0.5,2018;2020,2
+Escherichia coli,Imipenem,South Africa,iqr_log2,1.0,,0
+Escherichia coli,Imipenem,South Africa,iqr_log2,2.0,,0
+Escherichia coli,Imipenem,South Africa,iqr_log2,3.0,,0
+Escherichia coli,Imipenem,South Africa,iqr_log2,5.0,,0
+Escherichia coli,Meropenem,Israel,p75_log2,0.5,2018;2022,2
+Escherichia coli,Meropenem,Israel,p75_log2,1.0,2018,1
+Escherichia coli,Meropenem,Israel,p75_log2,2.0,2018,1
+Escherichia coli,Meropenem,Israel,p75_log2,3.0,2018,1
+Escherichia coli,Meropenem,Israel,p75_log2,5.0,,0
+Escherichia coli,Meropenem,Israel,p85_log2,0.5,2018;2022,2
+Escherichia coli,Meropenem,Israel,p85_log2,1.0,2018,1
+Escherichia coli,Meropenem,Israel,p85_log2,2.0,2018,1
+Escherichia coli,Meropenem,Israel,p85_log2,3.0,2018,1
+Escherichia coli,Meropenem,Israel,p85_log2,5.0,,0
+Escherichia coli,Meropenem,Israel,p90_log2,0.5,2018;2022,2
+Escherichia coli,Meropenem,Israel,p90_log2,1.0,2018,1
+Escherichia coli,Meropenem,Israel,p90_log2,2.0,2018,1
+Escherichia coli,Meropenem,Israel,p90_log2,3.0,2018,1
+Escherichia coli,Meropenem,Israel,p90_log2,5.0,,0
+Escherichia coli,Meropenem,Israel,p95_log2,0.5,2018;2022,2
+Escherichia coli,Meropenem,Israel,p95_log2,1.0,2018,1
+Escherichia coli,Meropenem,Israel,p95_log2,2.0,2018,1
+Escherichia coli,Meropenem,Israel,p95_log2,3.0,2018,1
+Escherichia coli,Meropenem,Israel,p95_log2,5.0,,0
+Escherichia coli,Meropenem,Israel,p97_log2,0.5,2018;2022,2
+Escherichia coli,Meropenem,Israel,p97_log2,1.0,2018,1
+Escherichia coli,Meropenem,Israel,p97_log2,2.0,2018,1
+Escherichia coli,Meropenem,Israel,p97_log2,3.0,2018,1
+Escherichia coli,Meropenem,Israel,p97_log2,5.0,,0
+Escherichia coli,Meropenem,Israel,gmean_log2,0.5,2018,1
+Escherichia coli,Meropenem,Israel,gmean_log2,1.0,2018,1
+Escherichia coli,Meropenem,Israel,gmean_log2,2.0,2018,1
+Escherichia coli,Meropenem,Israel,gmean_log2,3.0,2018,1
+Escherichia coli,Meropenem,Israel,gmean_log2,5.0,,0
+Escherichia coli,Meropenem,Israel,iqr_log2,0.5,2018,1
+Escherichia coli,Meropenem,Israel,iqr_log2,1.0,2018,1
+Escherichia coli,Meropenem,Israel,iqr_log2,2.0,,0
+Escherichia coli,Meropenem,Israel,iqr_log2,3.0,,0
+Escherichia coli,Meropenem,Israel,iqr_log2,5.0,,0
+Escherichia coli,Meropenem,South Africa,p75_log2,0.5,2020,1
+Escherichia coli,Meropenem,South Africa,p75_log2,1.0,2020,1
+Escherichia coli,Meropenem,South Africa,p75_log2,2.0,,0
+Escherichia coli,Meropenem,South Africa,p75_log2,3.0,,0
+Escherichia coli,Meropenem,South Africa,p75_log2,5.0,,0
+Escherichia coli,Meropenem,South Africa,p85_log2,0.5,2017;2021,2
+Escherichia coli,Meropenem,South Africa,p85_log2,1.0,2017,1
+Escherichia coli,Meropenem,South Africa,p85_log2,2.0,,0
+Escherichia coli,Meropenem,South Africa,p85_log2,3.0,,0
+Escherichia coli,Meropenem,South Africa,p85_log2,5.0,,0
+Escherichia coli,Meropenem,South Africa,p90_log2,0.5,2017,1
+Escherichia coli,Meropenem,South Africa,p90_log2,1.0,2017,1
+Escherichia coli,Meropenem,South Africa,p90_log2,2.0,,0
+Escherichia coli,Meropenem,South Africa,p90_log2,3.0,,0
+Escherichia coli,Meropenem,South Africa,p90_log2,5.0,,0
+Escherichia coli,Meropenem,South Africa,p95_log2,0.5,2017,1
+Escherichia coli,Meropenem,South Africa,p95_log2,1.0,2017,1
+Escherichia coli,Meropenem,South Africa,p95_log2,2.0,,0
+Escherichia coli,Meropenem,South Africa,p95_log2,3.0,,0
+Escherichia coli,Meropenem,South Africa,p95_log2,5.0,,0
+Escherichia coli,Meropenem,South Africa,p97_log2,0.5,2017,1
+Escherichia coli,Meropenem,South Africa,p97_log2,1.0,2017,1
+Escherichia coli,Meropenem,South Africa,p97_log2,2.0,,0
+Escherichia coli,Meropenem,South Africa,p97_log2,3.0,,0
+Escherichia coli,Meropenem,South Africa,p97_log2,5.0,,0
+Escherichia coli,Meropenem,South Africa,gmean_log2,0.5,2020,1
+Escherichia coli,Meropenem,South Africa,gmean_log2,1.0,2020,1
+Escherichia coli,Meropenem,South Africa,gmean_log2,2.0,2020,1
+Escherichia coli,Meropenem,South Africa,gmean_log2,3.0,,0
+Escherichia coli,Meropenem,South Africa,gmean_log2,5.0,,0
+Escherichia coli,Meropenem,South Africa,iqr_log2,0.5,2020,1
+Escherichia coli,Meropenem,South Africa,iqr_log2,1.0,2020,1
+Escherichia coli,Meropenem,South Africa,iqr_log2,2.0,2020,1
+Escherichia coli,Meropenem,South Africa,iqr_log2,3.0,2020,1
+Escherichia coli,Meropenem,South Africa,iqr_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p75_log2,0.5,2022,1
+Klebsiella pneumoniae,Imipenem,Israel,p75_log2,1.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p75_log2,2.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p75_log2,3.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p75_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p85_log2,0.5,2014,1
+Klebsiella pneumoniae,Imipenem,Israel,p85_log2,1.0,2014,1
+Klebsiella pneumoniae,Imipenem,Israel,p85_log2,2.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p85_log2,3.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p85_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p90_log2,0.5,2014,1
+Klebsiella pneumoniae,Imipenem,Israel,p90_log2,1.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p90_log2,2.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p90_log2,3.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p90_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p95_log2,0.5,2014;2021,2
+Klebsiella pneumoniae,Imipenem,Israel,p95_log2,1.0,2014;2021,2
+Klebsiella pneumoniae,Imipenem,Israel,p95_log2,2.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p95_log2,3.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p95_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p97_log2,0.5,2014;2017;2020;2022,4
+Klebsiella pneumoniae,Imipenem,Israel,p97_log2,1.0,2014,1
+Klebsiella pneumoniae,Imipenem,Israel,p97_log2,2.0,2014,1
+Klebsiella pneumoniae,Imipenem,Israel,p97_log2,3.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,p97_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,gmean_log2,0.5,2014;2016,2
+Klebsiella pneumoniae,Imipenem,Israel,gmean_log2,1.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,gmean_log2,2.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,gmean_log2,3.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,gmean_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,iqr_log2,0.5,2017;2022,2
+Klebsiella pneumoniae,Imipenem,Israel,iqr_log2,1.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,iqr_log2,2.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,iqr_log2,3.0,,0
+Klebsiella pneumoniae,Imipenem,Israel,iqr_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,South Africa,p75_log2,0.5,2019;2022,2
+Klebsiella pneumoniae,Imipenem,South Africa,p75_log2,1.0,2019;2022,2
+Klebsiella pneumoniae,Imipenem,South Africa,p75_log2,2.0,2020,1
+Klebsiella pneumoniae,Imipenem,South Africa,p75_log2,3.0,2020,1
+Klebsiella pneumoniae,Imipenem,South Africa,p75_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,South Africa,p85_log2,0.5,2016;2020,2
+Klebsiella pneumoniae,Imipenem,South Africa,p85_log2,1.0,2016;2020,2
+Klebsiella pneumoniae,Imipenem,South Africa,p85_log2,2.0,2018,1
+Klebsiella pneumoniae,Imipenem,South Africa,p85_log2,3.0,2018,1
+Klebsiella pneumoniae,Imipenem,South Africa,p85_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,South Africa,p90_log2,0.5,2017;2019,2
+Klebsiella pneumoniae,Imipenem,South Africa,p90_log2,1.0,2018,1
+Klebsiella pneumoniae,Imipenem,South Africa,p90_log2,2.0,2018,1
+Klebsiella pneumoniae,Imipenem,South Africa,p90_log2,3.0,2018,1
+Klebsiella pneumoniae,Imipenem,South Africa,p90_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,South Africa,p95_log2,0.5,2017,1
+Klebsiella pneumoniae,Imipenem,South Africa,p95_log2,1.0,2017,1
+Klebsiella pneumoniae,Imipenem,South Africa,p95_log2,2.0,2017,1
+Klebsiella pneumoniae,Imipenem,South Africa,p95_log2,3.0,2017,1
+Klebsiella pneumoniae,Imipenem,South Africa,p95_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,South Africa,p97_log2,0.5,2015;2017,2
+Klebsiella pneumoniae,Imipenem,South Africa,p97_log2,1.0,2015;2017,2
+Klebsiella pneumoniae,Imipenem,South Africa,p97_log2,2.0,2016,1
+Klebsiella pneumoniae,Imipenem,South Africa,p97_log2,3.0,2016,1
+Klebsiella pneumoniae,Imipenem,South Africa,p97_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,South Africa,gmean_log2,0.5,2015;2020;2022,3
+Klebsiella pneumoniae,Imipenem,South Africa,gmean_log2,1.0,2015;2020,2
+Klebsiella pneumoniae,Imipenem,South Africa,gmean_log2,2.0,2020,1
+Klebsiella pneumoniae,Imipenem,South Africa,gmean_log2,3.0,2020,1
+Klebsiella pneumoniae,Imipenem,South Africa,gmean_log2,5.0,,0
+Klebsiella pneumoniae,Imipenem,South Africa,iqr_log2,0.5,2019;2022,2
+Klebsiella pneumoniae,Imipenem,South Africa,iqr_log2,1.0,2019;2022,2
+Klebsiella pneumoniae,Imipenem,South Africa,iqr_log2,2.0,2019,1
+Klebsiella pneumoniae,Imipenem,South Africa,iqr_log2,3.0,,0
+Klebsiella pneumoniae,Imipenem,South Africa,iqr_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,p75_log2,0.5,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p75_log2,1.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p75_log2,2.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p75_log2,3.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p75_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,p85_log2,0.5,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p85_log2,1.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p85_log2,2.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p85_log2,3.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p85_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,p90_log2,0.5,2014;2018,2
+Klebsiella pneumoniae,Meropenem,Israel,p90_log2,1.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p90_log2,2.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p90_log2,3.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p90_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,p95_log2,0.5,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p95_log2,1.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p95_log2,2.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p95_log2,3.0,2018,1
+Klebsiella pneumoniae,Meropenem,Israel,p95_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,p97_log2,0.5,2014;2017;2021,3
+Klebsiella pneumoniae,Meropenem,Israel,p97_log2,1.0,2014;2017,2
+Klebsiella pneumoniae,Meropenem,Israel,p97_log2,2.0,2014;2017,2
+Klebsiella pneumoniae,Meropenem,Israel,p97_log2,3.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,p97_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,gmean_log2,0.5,2014;2017;2019,3
+Klebsiella pneumoniae,Meropenem,Israel,gmean_log2,1.0,2018;2020,2
+Klebsiella pneumoniae,Meropenem,Israel,gmean_log2,2.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,gmean_log2,3.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,gmean_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,Israel,iqr_log2,0.5,2016,1
+Klebsiella pneumoniae,Meropenem,Israel,iqr_log2,1.0,2016,1
+Klebsiella pneumoniae,Meropenem,Israel,iqr_log2,2.0,2016,1
+Klebsiella pneumoniae,Meropenem,Israel,iqr_log2,3.0,2016,1
+Klebsiella pneumoniae,Meropenem,Israel,iqr_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,p75_log2,0.5,2018,1
+Klebsiella pneumoniae,Meropenem,South Africa,p75_log2,1.0,2018,1
+Klebsiella pneumoniae,Meropenem,South Africa,p75_log2,2.0,2018,1
+Klebsiella pneumoniae,Meropenem,South Africa,p75_log2,3.0,2018,1
+Klebsiella pneumoniae,Meropenem,South Africa,p75_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,p85_log2,0.5,2015;2018,2
+Klebsiella pneumoniae,Meropenem,South Africa,p85_log2,1.0,2015;2018,2
+Klebsiella pneumoniae,Meropenem,South Africa,p85_log2,2.0,2015;2018,2
+Klebsiella pneumoniae,Meropenem,South Africa,p85_log2,3.0,2015,1
+Klebsiella pneumoniae,Meropenem,South Africa,p85_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,p90_log2,0.5,2015;2017,2
+Klebsiella pneumoniae,Meropenem,South Africa,p90_log2,1.0,2015;2017,2
+Klebsiella pneumoniae,Meropenem,South Africa,p90_log2,2.0,2017,1
+Klebsiella pneumoniae,Meropenem,South Africa,p90_log2,3.0,2017,1
+Klebsiella pneumoniae,Meropenem,South Africa,p90_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,p95_log2,0.5,2015;2017,2
+Klebsiella pneumoniae,Meropenem,South Africa,p95_log2,1.0,2017,1
+Klebsiella pneumoniae,Meropenem,South Africa,p95_log2,2.0,2017,1
+Klebsiella pneumoniae,Meropenem,South Africa,p95_log2,3.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,p95_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,p97_log2,0.5,2015;2017,2
+Klebsiella pneumoniae,Meropenem,South Africa,p97_log2,1.0,2017,1
+Klebsiella pneumoniae,Meropenem,South Africa,p97_log2,2.0,2017,1
+Klebsiella pneumoniae,Meropenem,South Africa,p97_log2,3.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,p97_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,gmean_log2,0.5,2018;2020;2022,3
+Klebsiella pneumoniae,Meropenem,South Africa,gmean_log2,1.0,2018;2021,2
+Klebsiella pneumoniae,Meropenem,South Africa,gmean_log2,2.0,2018,1
+Klebsiella pneumoniae,Meropenem,South Africa,gmean_log2,3.0,2018,1
+Klebsiella pneumoniae,Meropenem,South Africa,gmean_log2,5.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,iqr_log2,0.5,2016;2020;2022,3
+Klebsiella pneumoniae,Meropenem,South Africa,iqr_log2,1.0,2018,1
+Klebsiella pneumoniae,Meropenem,South Africa,iqr_log2,2.0,2018,1
+Klebsiella pneumoniae,Meropenem,South Africa,iqr_log2,3.0,,0
+Klebsiella pneumoniae,Meropenem,South Africa,iqr_log2,5.0,,0

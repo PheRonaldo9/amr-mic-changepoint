@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the article and the software."
+title: "amr-mic-changepoint: Change-point detection on MIC percentile time series for carbapenem resistance early warning"
+authors:
+  - family-names: Awene
+    given-names: Pheroze
+  - family-names: Owino
+    given-names: Lilian
+  - family-names: Cheruiyot
+    given-names: Abraham
+version: 1.0.0
+date-released: 2026-05-13
+license: MIT
+repository-code: "https://github.com/PheRonaldo9/amr-mic-changepoint"
+keywords:
+  - antimicrobial resistance
+  - change point detection
+  - carbapenem resistance
+  - Klebsiella pneumoniae
+  - early warning
+  - AMR surveillance
+preferred-citation:
+  type: article
+  title: "Change Point Detection in MIC Percentile Time Series as an Early Warning System for Carbapenem Resistance Emergence in Klebsiella pneumoniae and Escherichia coli: A Retrospective Analysis of the Vivli AMR Register (Israel and South Africa, 2012-2023)"
+  authors:
+    - family-names: Awene
+      given-names: Pheroze
+    - family-names: Owino
+      given-names: Lilian
+    - family-names: Cheruiyot
+      given-names: Abraham
+  journal: "Wellcome Open Research"
+  year: 2026

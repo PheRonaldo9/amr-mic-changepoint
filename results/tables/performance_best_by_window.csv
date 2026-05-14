@@ -1,0 +1,25 @@
+pathogen,antimicrobial,country,window,best_feature,penalty,TP,FP,FN,precision,recall,f1,mean_lead_time,change_point_years,matched_event_years
+Escherichia coli,Imipenem,Israel,combined,p75_log2,0.6212,0,0,0,,,,,,
+Escherichia coli,Imipenem,Israel,concurrent,p75_log2,0.6212,0,0,0,,,,,,
+Escherichia coli,Imipenem,Israel,predictive,p75_log2,0.6212,0,0,0,,,,,,
+Escherichia coli,Imipenem,South Africa,combined,p75_log2,0.6212,0,0,0,,,,,,
+Escherichia coli,Imipenem,South Africa,concurrent,p75_log2,0.6212,0,0,0,,,,,,
+Escherichia coli,Imipenem,South Africa,predictive,p75_log2,0.6212,0,0,0,,,,,,
+Escherichia coli,Meropenem,Israel,combined,p75_log2,0.5995,0,1,0,0.0,,,,2018,
+Escherichia coli,Meropenem,Israel,concurrent,p75_log2,0.5995,0,1,0,0.0,,,,2018,
+Escherichia coli,Meropenem,Israel,predictive,p75_log2,0.5995,0,1,0,0.0,,,,2018,
+Escherichia coli,Meropenem,South Africa,combined,p75_log2,0.5493,0,1,0,0.0,,,,2020,
+Escherichia coli,Meropenem,South Africa,concurrent,p75_log2,0.5493,0,1,0,0.0,,,,2020,
+Escherichia coli,Meropenem,South Africa,predictive,p75_log2,0.5493,0,1,0,0.0,,,,2020,
+Klebsiella pneumoniae,Imipenem,Israel,combined,p75_log2,0.6212,0,0,0,,,,,,
+Klebsiella pneumoniae,Imipenem,Israel,concurrent,p75_log2,0.6212,0,0,0,,,,,,
+Klebsiella pneumoniae,Imipenem,Israel,predictive,p75_log2,0.6212,0,0,0,,,,,,
+Klebsiella pneumoniae,Imipenem,South Africa,combined,p90_log2,0.6212,3,0,0,1.0,1.0,1.0,1.75,2017;2019,2017;2020;2022
+Klebsiella pneumoniae,Imipenem,South Africa,concurrent,p95_log2,0.6212,1,0,2,1.0,0.3333333333333333,0.5,0.0,2017,2017
+Klebsiella pneumoniae,Imipenem,South Africa,predictive,p97_log2,0.6212,2,0,1,1.0,0.6666666666666666,0.8,2.5,2015;2017,2017;2020
+Klebsiella pneumoniae,Meropenem,Israel,combined,p75_log2,0.6212,0,1,0,0.0,,,,2018,
+Klebsiella pneumoniae,Meropenem,Israel,concurrent,p75_log2,0.6212,0,1,0,0.0,,,,2018,
+Klebsiella pneumoniae,Meropenem,Israel,predictive,p75_log2,0.6212,0,1,0,0.0,,,,2018,
+Klebsiella pneumoniae,Meropenem,South Africa,combined,iqr_log2,0.6212,3,0,0,1.0,1.0,1.0,1.3333333333333333,2016;2020,2017;2021;2022
+Klebsiella pneumoniae,Meropenem,South Africa,concurrent,p90_log2,0.6212,1,1,2,0.5,0.3333333333333333,0.4,0.0,2015;2017,2017
+Klebsiella pneumoniae,Meropenem,South Africa,predictive,iqr_log2,0.6212,3,0,0,1.0,1.0,1.0,1.3333333333333333,2016;2020,2017;2021;2022

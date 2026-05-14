@@ -1,0 +1,9 @@
+Pathogen,Antimicrobial,Country,predictive: best feature,predictive: F1,predictive: P/R,predictive: lead (yr),predictive: CP years,concurrent: best feature,concurrent: F1,concurrent: P/R,concurrent: lead (yr),concurrent: CP years,combined: best feature,combined: F1,combined: P/R,combined: lead (yr),combined: CP years
+Escherichia coli,Imipenem,Israel,—,—,—,—,—,—,—,—,—,—,—,—,—,—,—
+Escherichia coli,Imipenem,South Africa,—,—,—,—,—,—,—,—,—,—,—,—,—,—,—
+Escherichia coli,Meropenem,Israel,—,—,—,—,—,—,—,—,—,—,—,—,—,—,—
+Escherichia coli,Meropenem,South Africa,—,—,—,—,—,—,—,—,—,—,—,—,—,—,—
+Klebsiella pneumoniae,Imipenem,Israel,—,—,—,—,—,—,—,—,—,—,—,—,—,—,—
+Klebsiella pneumoniae,Imipenem,South Africa,p97_log2,0.80,1.00 / 0.67,2.5,2015;2017,p95_log2,0.50,1.00 / 0.33,0.0,2017,p90_log2,1.00,1.00 / 1.00,1.8,2017;2019
+Klebsiella pneumoniae,Meropenem,Israel,—,—,—,—,—,—,—,—,—,—,—,—,—,—,—
+Klebsiella pneumoniae,Meropenem,South Africa,iqr_log2,1.00,1.00 / 1.00,1.3,2016;2020,p90_log2,0.40,0.50 / 0.33,0.0,2015;2017,iqr_log2,1.00,1.00 / 1.00,1.3,2016;2020
